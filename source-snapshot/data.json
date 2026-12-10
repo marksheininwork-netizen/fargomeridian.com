@@ -1,0 +1,903 @@
+{
+ "km": [
+  {
+   "name": "Metals",
+   "page": "ProductsMetals",
+   "children": [
+    {
+     "name": "Prime",
+     "page": "ProductsPrime",
+     "children": [
+      {
+       "name": "Ferrous",
+       "page": "ProductsFerrous",
+       "children": [
+        {
+         "name": "Flat",
+         "page": "ProductsFlat",
+         "children": [
+          {
+           "name": "HR",
+           "page": "ProductsHR",
+           "children": [
+            {
+             "name": "HR Coils",
+             "page": "ProductsHRCoils"
+            },
+            {
+             "name": "HR Sheets",
+             "page": "ProductsHRSheets"
+            }
+           ]
+          },
+          {
+           "name": "CR",
+           "page": "ProductsCR",
+           "children": [
+            {
+             "name": "CR Coils",
+             "page": "ProductsCRCoils"
+            },
+            {
+             "name": "CR Sheets",
+             "page": "ProductsCRSheets"
+            }
+           ]
+          },
+          {
+           "name": "Electro Galvanized Coils",
+           "page": "ProductsElectroGalvanizedCoils"
+          },
+          {
+           "name": "Galvanized Coils",
+           "page": "ProductsGalvanizedCoils"
+          },
+          {
+           "name": "Galvalume Coils",
+           "page": "ProductsGalvalumeCoils"
+          },
+          {
+           "name": "Galvanneal Coils",
+           "page": "ProductsGalvannealCoils"
+          },
+          {
+           "name": "Tinplate Coils",
+           "page": "ProductsTinplateCoils"
+          }
+         ]
+        },
+        {
+         "name": "Long",
+         "page": "ProductsLong",
+         "children": [
+          {
+           "name": "Deformed Bars",
+           "page": "ProductsDeformedBars"
+          },
+          {
+           "name": "MS Billets",
+           "page": "ProductsMSBillets"
+          },
+          {
+           "name": "Wire Rods",
+           "page": "ProductsWireRods"
+          }
+         ]
+        },
+        {
+         "name": "Pipes",
+         "page": "ProductsPipes",
+         "children": [
+          {
+           "name": "MS Pipes",
+           "page": "ProductsMSPipes"
+          },
+          {
+           "name": "MS Galvanized Pipes",
+           "page": "ProductsMSGalvanizedPipes"
+          },
+          {
+           "name": "Seamless Pipes",
+           "page": "ProductsSeamlessPipes"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Non Ferrous",
+       "page": "ProductsNonFerrous",
+       "children": [
+        {
+         "name": "Aluminium Ingots",
+         "page": "ProductsAluminiumIngots"
+        },
+        {
+         "name": "Copper Cathodes",
+         "page": "ProductsCopperCathodes"
+        },
+        {
+         "name": "Lead Ingots",
+         "page": "ProductsLeadIngots"
+        },
+        {
+         "name": "Nickel Cathodes",
+         "page": "ProductsNickelCathodes"
+        },
+        {
+         "name": "SS Coils",
+         "page": "ProductsSSCoils"
+        },
+        {
+         "name": "SS Sheets",
+         "page": "ProductsSSSheets"
+        },
+        {
+         "name": "SS Pipes",
+         "page": "ProductsSSPipes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Secondary",
+     "page": "ProductsSecondary",
+     "children": [
+      {
+       "name": "Ferrous",
+       "page": "ProductsSecondaryFerrous",
+       "children": [
+        {
+         "name": "HRPO / CR1B Sheets",
+         "page": "ProductsHRPO"
+        },
+        {
+         "name": "GI Coils",
+         "page": "ProductsGICoils"
+        },
+        {
+         "name": "Cover Sheets",
+         "page": "ProductsCoverSheets"
+        },
+        {
+         "name": "EG Cut Sheets",
+         "page": "ProductsEGCutSheets"
+        },
+        {
+         "name": "Silicon Coils",
+         "page": "ProductsSiliconCoils"
+        },
+        {
+         "name": "Tinplate Sheets",
+         "page": "ProductsTinplateSheets"
+        },
+        {
+         "name": "EG Sheets",
+         "page": "ProductsEGSheets"
+        }
+       ]
+      },
+      {
+       "name": "Non-Ferrous",
+       "page": "ProductsSecondaryNonFerrous",
+       "children": [
+        {
+         "name": "Secondary Aluminium Ingots",
+         "page": "ProductsSecondaryAluminiumIngots"
+        },
+        {
+         "name": "Secondary Lead Ingots",
+         "page": "ProductsSecondaryLeadIngots"
+        },
+        {
+         "name": "SS Coils",
+         "page": "ProductsSecondarySSCoils"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Scrap",
+     "page": "ProductsScrap",
+     "children": [
+      {
+       "name": "Ferrous",
+       "page": "ProductsScrapFerrous",
+       "children": [
+        {
+         "name": "Rerollable Scrap",
+         "page": "ProductsRerollableScrap",
+         "children": [
+          {
+           "name": "End Plates",
+           "page": "ProductsEndPlates"
+          },
+          {
+           "name": "Half Moon Pipes",
+           "page": "ProductsHalfMoonPipes"
+          },
+          {
+           "name": "H Beams",
+           "page": "ProductsHBeams"
+          },
+          {
+           "name": "Side Plate Cuttings",
+           "page": "ProductsSidePlateCuttings"
+          }
+         ]
+        },
+        {
+         "name": "HMS",
+         "page": "ProductsHMS"
+        },
+        {
+         "name": "PNS",
+         "page": "ProductsPNS"
+        },
+        {
+         "name": "Shredded Scrap",
+         "page": "ProductsShreddedScrap"
+        },
+        {
+         "name": "MS Turnings",
+         "page": "ProductsMSTurnings"
+        },
+        {
+         "name": "Tyre Wire Bundles",
+         "page": "ProductsTyreWireBundles"
+        },
+        {
+         "name": "Tinplate Bundles",
+         "page": "ProductsTinplateBundles"
+        }
+       ]
+      },
+      {
+       "name": "Non-Ferrous",
+       "page": "ProductsScrapNonFerrous",
+       "children": [
+        {
+         "name": "SS Scrap",
+         "page": "ProductsSSScrap",
+         "children": [
+          {
+           "name": "Solid",
+           "page": "ProductsSSSolid",
+           "children": [
+            {
+             "name": "SS 430 and SS 410",
+             "page": "ProductsSS430410"
+            },
+            {
+             "name": "SS 201",
+             "page": "ProductsSS201"
+            },
+            {
+             "name": "SS 304 and SS 316",
+             "page": "ProductsSS304316"
+            }
+           ]
+          },
+          {
+           "name": "Turnings",
+           "page": "ProductsSSTurnings"
+          }
+         ]
+        },
+        {
+         "name": "Clean Aluminium Extrusion",
+         "page": "ProductsCleanAluminiumExtrusion"
+        },
+        {
+         "name": "Aluminium Wheels",
+         "page": "ProductsAluminiumWheels"
+        },
+        {
+         "name": "Mix SS Scrap",
+         "page": "ProductsMixSSScrap"
+        },
+        {
+         "name": "Brass & Copper Mix",
+         "page": "ProductsBrassCopperMix"
+        },
+        {
+         "name": "UBC Scrap",
+         "page": "ProductsUBCScrap"
+        },
+        {
+         "name": "Lead Scrap",
+         "page": "ProductsLeadScrap"
+        },
+        {
+         "name": "Copper Wire Scrap",
+         "page": "ProductsCopperWireScrap"
+        },
+        {
+         "name": "Mix Copper Scrap",
+         "page": "ProductsMixCopperScrap"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Foundry Raw Material",
+   "page": "ProductsFoundry",
+   "children": [
+    {
+     "name": "CR Corner Cutting Scrap",
+     "page": "ProductsCRCornerCutting"
+    },
+    {
+     "name": "CR Bundle Scrap",
+     "page": "ProductsCRBundle"
+    },
+    {
+     "name": "CR Punching Scrap",
+     "page": "ProductsCRPunching"
+    },
+    {
+     "name": "Cast Iron Borings",
+     "page": "ProductsCastIronBorings"
+    },
+    {
+     "name": "Foundry Pig Iron",
+     "page": "ProductsFoundryPigIron"
+    }
+   ]
+  },
+  {
+   "name": "Processed Skull",
+   "page": "ProductsSkull",
+   "children": [
+    {
+     "name": "Processed Skull",
+     "page": "ProductsProcessedSkull"
+    }
+   ]
+  },
+  {
+   "name": "Secondary Pig Iron",
+   "page": "ProductsPigIron",
+   "children": [
+    {
+     "name": "Secondary Pig Iron",
+     "page": "ProductsSecondaryPigIron"
+    }
+   ]
+  },
+  {
+   "name": "Plastics",
+   "page": "ProductsPlastics",
+   "children": [
+    {
+     "name": "Granules",
+     "page": "ProductsGranules"
+    },
+    {
+     "name": "HDPE",
+     "page": "ProductsHDPE"
+    },
+    {
+     "name": "LDPE",
+     "page": "ProductsLDPE"
+    },
+    {
+     "name": "PP",
+     "page": "ProductsPP"
+    }
+   ]
+  },
+  {
+   "name": "Minerals",
+   "page": "ProductsMinerals",
+   "children": [
+    {
+     "name": "Iron Ore",
+     "page": "ProductsIronOre",
+     "children": [
+      {
+       "name": "Iron Ore Lumps",
+       "page": "ProductsIronOreLumps"
+      },
+      {
+       "name": "Iron Ore Fines",
+       "page": "ProductsIronOreFines"
+      }
+     ]
+    },
+    {
+     "name": "Mill Scale",
+     "page": "ProductsMillScale",
+     "children": [
+      {
+       "name": "Mill Scale",
+       "page": "ProductsMillScaleProduct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Others",
+   "page": "ProductsOthers",
+   "children": [
+    {
+     "name": "Coal",
+     "page": "ProductsCoal"
+    },
+    {
+     "name": "Rice",
+     "page": "ProductsRice"
+    },
+    {
+     "name": "Soft Commodities",
+     "page": "ProductsSoftCommodities"
+    },
+    {
+     "name": "Used Tyres",
+     "page": "ProductsUsedTyres"
+    }
+   ]
+  }
+ ],
+ "$N": [
+  {
+   "name": "Aluminium",
+   "page": "ProductsAluminium",
+   "children": [
+    {
+     "name": "Alloys",
+     "page": "ProductsAluminiumAlloys"
+    },
+    {
+     "name": "Ingots",
+     "page": "ProductsAluminiumIngots"
+    },
+    {
+     "name": "Wire Rod",
+     "page": "ProductsAluminiumWireRod"
+    }
+   ]
+  },
+  {
+   "name": "Brass",
+   "page": "ProductsBrass",
+   "children": [
+    {
+     "name": "Ingots",
+     "page": "ProductsBrassIngots"
+    },
+    {
+     "name": "Alloys",
+     "page": "ProductsBrassAlloys"
+    }
+   ]
+  },
+  {
+   "name": "Steel",
+   "page": "ProductsSteel",
+   "children": [
+    {
+     "name": "Slabs",
+     "page": "ProductsSteelSlabs"
+    },
+    {
+     "name": "Billets",
+     "page": "ProductsSteelBillets"
+    }
+   ]
+  },
+  {
+   "name": "Copper",
+   "page": "ProductsCopper",
+   "children": [
+    {
+     "name": "Cathodes",
+     "page": "ProductsCopperCathodes"
+    }
+   ]
+  }
+ ],
+ "Br": [
+  {
+   "name": "Singapore",
+   "country": "Singapore",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Rotterdam",
+   "country": "Netherlands",
+   "lat": 51.9244,
+   "lng": 4.4777,
+   "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Shanghai",
+   "country": "China",
+   "lat": 31.2304,
+   "lng": 121.4737,
+   "image": "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Dubai",
+   "country": "UAE",
+   "lat": 25.2048,
+   "lng": 55.2708,
+   "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Los Angeles",
+   "country": "USA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "image": "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Hamburg",
+   "country": "Germany",
+   "lat": 53.5511,
+   "lng": 9.9937,
+   "image": "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Hong Kong",
+   "country": "China",
+   "lat": 22.302711,
+   "lng": 114.177216,
+   "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/061165e73_image.png"
+  },
+  {
+   "name": "Mumbai",
+   "country": "India",
+   "lat": 19.076,
+   "lng": 72.8777,
+   "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Tokyo",
+   "country": "Japan",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "New York",
+   "country": "USA",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Busan",
+   "country": "South Korea",
+   "lat": 35.166668,
+   "lng": 129.066666,
+   "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Antwerp",
+   "country": "Belgium",
+   "lat": 51.260197,
+   "lng": 4.402771,
+   "image": "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop&sig=antwerp"
+  },
+  {
+   "name": "Santos",
+   "country": "Brazil",
+   "lat": -23.9618,
+   "lng": -46.3322,
+   "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Jebel Ali",
+   "country": "UAE",
+   "lat": 25.013,
+   "lng": 55.109,
+   "image": "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800&h=500&fit=crop"
+  },
+  {
+   "name": "Port Klang",
+   "country": "Malaysia",
+   "lat": 3.0048,
+   "lng": 101.3933,
+   "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&h=500&fit=crop"
+  }
+ ],
+ "BN": [
+  {
+   "id": "logo-1",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/18f21fe0a_IMG_0164.png",
+   "alt": "Fargo Meridian Logo (Original)",
+   "category": "Branding"
+  },
+  {
+   "id": "logo-2",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/77d23ac96_image.png",
+   "alt": "Fargo Meridian Logo",
+   "category": "Branding"
+  },
+  {
+   "id": "about-1",
+   "src": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop",
+   "alt": "Business Meeting",
+   "category": "About"
+  },
+  {
+   "id": "about-2",
+   "src": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=400&fit=crop",
+   "alt": "Team Discussion",
+   "category": "About"
+  },
+  {
+   "id": "exec-director",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/bf0e8f5eb_Lerner.png",
+   "alt": "Evgeni Lerner - Executive Director",
+   "category": "About"
+  },
+  {
+   "id": "vision-1",
+   "src": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=250&fit=crop",
+   "alt": "Vision",
+   "category": "About"
+  },
+  {
+   "id": "vision-2",
+   "src": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop",
+   "alt": "Mission - Recycle",
+   "category": "About"
+  },
+  {
+   "id": "vision-3",
+   "src": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop",
+   "alt": "Core Values",
+   "category": "About"
+  },
+  {
+   "id": "world-map",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/976d4c986_image.png",
+   "alt": "World Map with Network Locations",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-singapore",
+   "src": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&h=500&fit=crop",
+   "alt": "Singapore",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-rotterdam",
+   "src": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&h=500&fit=crop",
+   "alt": "Rotterdam, Netherlands",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-shanghai",
+   "src": "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&h=500&fit=crop",
+   "alt": "Shanghai, China",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-dubai",
+   "src": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=500&fit=crop",
+   "alt": "Dubai, UAE",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-losangeles",
+   "src": "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=800&h=500&fit=crop",
+   "alt": "Los Angeles, USA",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-hamburg",
+   "src": "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop",
+   "alt": "Hamburg, Germany",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-hongkong",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/061165e73_image.png",
+   "alt": "Hong Kong Skyline",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-mumbai",
+   "src": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&h=500&fit=crop",
+   "alt": "Mumbai, India",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-tokyo",
+   "src": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=500&fit=crop",
+   "alt": "Tokyo, Japan",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-newyork",
+   "src": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&h=500&fit=crop",
+   "alt": "New York, USA",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-busan",
+   "src": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&h=500&fit=crop",
+   "alt": "Busan, South Korea",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-antwerp",
+   "src": "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop&sig=antwerp",
+   "alt": "Antwerp, Belgium",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-santos",
+   "src": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&h=500&fit=crop",
+   "alt": "Santos, Brazil",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-jebelali",
+   "src": "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800&h=500&fit=crop",
+   "alt": "Jebel Ali, UAE",
+   "category": "Global Networks"
+  },
+  {
+   "id": "city-portklang",
+   "src": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&h=500&fit=crop",
+   "alt": "Port Klang, Malaysia",
+   "category": "Global Networks"
+  },
+  {
+   "id": "prod-aluminium",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/6df1831b1_image.png",
+   "alt": "Aluminium",
+   "category": "Products"
+  },
+  {
+   "id": "prod-aluminium-alloys",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/772b405e5_image.png",
+   "alt": "Aluminium Alloys",
+   "category": "Products"
+  },
+  {
+   "id": "prod-aluminium-ingots",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/d149ff95c_image.png",
+   "alt": "Aluminium Ingots",
+   "category": "Products"
+  },
+  {
+   "id": "prod-aluminium-wirerod",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/79fb36407_image.png",
+   "alt": "Aluminium Wire Rod",
+   "category": "Products"
+  },
+  {
+   "id": "prod-brass",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/827091669_image.png",
+   "alt": "Brass",
+   "category": "Products"
+  },
+  {
+   "id": "prod-brass-ingots",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/4413f8226_image.png",
+   "alt": "Brass Ingots",
+   "category": "Products"
+  },
+  {
+   "id": "prod-brass-alloys",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/5224ff292_image.png",
+   "alt": "Brass Alloys",
+   "category": "Products"
+  },
+  {
+   "id": "prod-steel",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/b16695a4d_image.png",
+   "alt": "Steel",
+   "category": "Products"
+  },
+  {
+   "id": "prod-steel-slabs",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/4f214e248_image.png",
+   "alt": "Steel Slabs",
+   "category": "Products"
+  },
+  {
+   "id": "prod-steel-billets",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/d3d3281e6_image.png",
+   "alt": "Steel Billets",
+   "category": "Products"
+  },
+  {
+   "id": "prod-copper",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/67865dada_image.png",
+   "alt": "Copper",
+   "category": "Products"
+  },
+  {
+   "id": "prod-copper-cathodes",
+   "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/a230a53e5_image.png",
+   "alt": "Copper Cathodes",
+   "category": "Products"
+  }
+ ],
+ "mu": [
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/6df1831b1_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/827091669_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/b16695a4d_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/67865dada_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/772b405e5_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/d149ff95c_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/79fb36407_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/4413f8226_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/5224ff292_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/a230a53e5_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/4f214e248_image.png",
+  "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698faaa29b49ff2d5aa20eb8/d3d3281e6_image.png"
+ ],
+ "Rm": [
+  {
+   "label": "Home",
+   "page": "Home"
+  },
+  {
+   "label": "About Us",
+   "page": "About",
+   "children": [
+    {
+     "label": "Corporate Profile",
+     "page": "About"
+    },
+    {
+     "label": "Vision / Mission / Core Values",
+     "page": "VisionMission"
+    },
+    {
+     "label": "Executive Director's Message",
+     "page": "ExecutiveDirectorMessage"
+    },
+    {
+     "label": "Global Networks",
+     "page": "GlobalNetworks"
+    }
+   ]
+  },
+  {
+   "label": "Products",
+   "page": "Products",
+   "children": [
+    {
+     "label": "Aluminium",
+     "page": "ProductsAluminium"
+    },
+    {
+     "label": "Brass",
+     "page": "ProductsBrass"
+    },
+    {
+     "label": "Steel",
+     "page": "ProductsSteel"
+    },
+    {
+     "label": "Copper",
+     "page": "ProductsCopper"
+    },
+    {
+     "label": "Image Gallery",
+     "page": "ImageGalleryPage"
+    }
+   ]
+  },
+  {
+   "label": "Contact Us",
+   "page": "Contact"
+  }
+ ]
+}
