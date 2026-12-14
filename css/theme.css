@@ -29,4 +29,4 @@
 .gal-grid img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--paper-2);display:block}
 .gal-grid figcaption{padding:.7rem .9rem;font-size:.88rem}.gal-grid figcaption span{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.1em}
 .gal-search{width:100%;max-width:28rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;font:inherit;margin-bottom:1rem;background:var(--card)}
-@media(max-width:860px){.prod,.letter{grid-template-columns:1fr}.tree{position:static}.person-card{grid-template-columns:1fr}.person-card img{max-width:14rem}}
+@media(max-width:860px){.prod,.letter{grid-template-columns:minmax(0,1fr)}.prod>*{min-width:0}.prod .prose table{display:block;overflow-x:auto;max-width:100%}.tree{position:static}.person-card{grid-template-columns:1fr}.person-card img{max-width:14rem}}
