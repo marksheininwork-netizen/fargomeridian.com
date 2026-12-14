@@ -95,25 +95,47 @@ LINK = re.compile(r"^\[https?://[^\]]+\]$")
 IMGL = re.compile(r"^\[img: ")
 
 # ---------------------------------------------------------------- photos for product pages (new, by product family)
-RULES = [("Tyre", "tyres"), ("UsedTyres", "tyres"), ("Rice", "rice"), ("SoftCommodities", "rice"), ("Coal", "coal"),
-         ("HDPE", "pellets"), ("LDPE", "pellets"), ("ProductsPP", "pellets"), ("Granules", "pellets"), ("Plastics", "pellets"),
-         ("IronOreLumps", "haul"), ("IronOreFines", "quarry"), ("IronOre", "mine"), ("MillScale", "quarry"), ("Minerals", "mine"),
-         ("CopperWire", "wire"), ("Cathodes", "plate"), ("Copper", "wire"), ("Brass", "copper"), ("AluminiumIngots", "plate"), ("AluminiumWireRod", "wire"), ("Aluminium", "alu"), ("UBC", "alu"),
-         ("Pipes", "pipes"), ("SSPipes", "tubes"), ("HalfMoon", "pipes2"), ("Seamless", "tubes"),
-         ("Skull", "pour"), ("PigIron", "foundry"), ("Foundry", "foundry"), ("Billets", "pour"), ("Slabs", "foundry"), ("Steel", "foundry"),
-         ("Shredded", "cars"), ("HMS", "scrap"), ("PNS", "scrap"), ("Scrap", "scrap"), ("Turnings", "scrap"), ("Borings", "scrap"),
-         ("Punching", "scrap"), ("CornerCutting", "scrap"), ("SidePlate", "scrap"), ("EndPlates", "plate"),
-         ("Sheets", "plate"), ("CoverSheets", "plate"), ("Bundle", "coils2"), ("Coils", "coils"), ("HR", "coils"), ("CR", "coils2"),
-         ("Flat", "coils"), ("Long", "factory"), ("DeformedBars", "factory"), ("WireRods", "factory"), ("HBeams", "factory"),
-         ("SS", "plate"), ("Nickel", "plate"), ("Lead", "plate"), ("Others", "port"), ("Secondary", "factory"), ("Prime", "coils2"),
-         ("Ferrous", "coils"), ("Metals", "factory"), ("Products", "port")]
-
-
-SPARE = ["plate", "coils", "coils2", "alu", "scrap", "foundry", "pour", "pipes", "factory", "port", "tubes", "pipes2", "cars", "haul"]
+# Every product page gets a photo of that actual product. "ai-*" images were generated in Gemini where no
+# accurate stock photo existed. TODO entries still use the closest real photo until their AI image is made.
+PHOTO = {
+    "Metals": "coils", "Prime": "coils2", "Ferrous": "coils", "Flat": "coils", "HR": "coils", "HRCoils": "coils",
+    "HRSheets": "hrsheet", "CR": "coils2", "CRCoils": "coils2", "CRSheets": "sheets", "ElectroGalvanizedCoils": "coils2",
+    "GalvanizedCoils": "coils", "GalvalumeCoils": "coils2", "GalvannealCoils": "coils", "TinplateCoils": "coils2",
+    "Long": "rebar", "DeformedBars": "rebar", "MSBillets": "billets", "WireRods": "ai-wirerod",
+    "Pipes": "pipes", "MSPipes": "pipes", "MSGalvanizedPipes": "pipes2", "SeamlessPipes": "tubes",
+    "NonFerrous": "cathodes", "AluminiumIngots": "ai-alingots", "CopperCathodes": "cathodes", "LeadIngots": "ai-leadingots",
+    "NickelCathodes": "ai-nickel", "SSCoils": "coils2", "SSSheets": "sheets", "SSPipes": "sspipes",
+    "Secondary": "sheets", "SecondaryFerrous": "sheets", "HRPO": "coils", "GICoils": "coils2", "CoverSheets": "sheets",
+    "EGCutSheets": "sheets", "SiliconCoils": "coils", "TinplateSheets": "sheets",  # TODO ai tinplate
+    "EGSheets": "sheets", "SecondaryNonFerrous": "ai-alingots", "SecondaryAluminiumIngots": "ai-alingots",
+    "SecondaryLeadIngots": "ai-leadingots", "SecondarySSCoils": "coils2",
+    "Scrap": "scrap", "ScrapFerrous": "scrap", "RerollableScrap": "sections", "EndPlates": "hrsheet",
+    "HalfMoonPipes": "pipes2", "HBeams": "ai-hbeams", "SidePlateCuttings": "scrap",  # TODO ai offcuts
+    "HMS": "scrap", "PNS": "scrap", "ShreddedScrap": "cars",  # TODO ai shredded
+    "MSTurnings": "turnings", "TyreWireBundles": "tyres",  # TODO ai tyre wire
+    "TinplateBundles": "scrap", "ScrapNonFerrous": "mixscrap", "SSScrap": "mixscrap", "SSSolid": "mixscrap",
+    "SS430410": "mixscrap", "SS201": "mixscrap", "SS304316": "mixscrap",  # TODO ai stainless scrap
+    "SSTurnings": "turnings", "CleanAluminiumExtrusion": "alu",  # TODO ai extrusion
+    "AluminiumWheels": "wheel", "MixSSScrap": "mixscrap", "BrassCopperMix": "brass", "UBCScrap": "ai-ubc",
+    "LeadScrap": "scrap", "CopperWireScrap": "cuwire", "MixCopperScrap": "cuwire",  # TODO ai copper scrap
+    "Foundry": "foundry", "CRCornerCutting": "scrap", "CRBundle": "scrap", "CRPunching": "scrap",
+    "CastIronBorings": "turnings", "FoundryPigIron": "ai-pigiron",
+    "Skull": "pour", "ProcessedSkull": "pour", "PigIron": "ai-pigiron", "SecondaryPigIron": "ai-pigiron",
+    "Plastics": "ai-granules", "Granules": "ai-granules", "HDPE": "ai-granules", "LDPE": "ai-granules", "PP": "ai-granules",
+    "Minerals": "mine", "IronOre": "mine", "IronOreLumps": "haul", "IronOreFines": "quarry",
+    "MillScale": "ai-millscale", "MillScaleProduct": "ai-millscale",
+    "Others": "port", "Coal": "coal", "Rice": "rice", "SoftCommodities": "rice", "UsedTyres": "tyres",
+    "Aluminium": "ai-alingots", "AluminiumAlloys": "ai-alloyingots", "AluminiumWireRod": "ai-alwirerod",
+    "Brass": "brass", "BrassIngots": "ai-brassingots", "BrassAlloys": "brass",
+    "Steel": "ai-slabs", "SteelSlabs": "ai-slabs", "SteelBillets": "billets2", "Copper": "cathodes",
+}
+# a second shot of the same product, used when sibling cards would otherwise repeat one photo
+ALT = {"coils": "coils2", "coils2": "coils", "billets": "billets2", "billets2": "billets", "sheets": "hrsheet",
+       "pipes": "pipes2", "pipes2": "pipes", "mixscrap": "scrap", "scrap": "mixscrap"}
 
 
 def photo_for(name):
-    return next(p for k, p in RULES if k in name)
+    return PHOTO[name[len("Products"):] if name.startswith("Products") else name]
 
 
 # ---------------------------------------------------------------- product trees
@@ -215,8 +237,8 @@ def product_page(name):
     cards, used = "", []
     for k in kids:
         ph = photo_for(k["page"])
-        if ph in used:
-            ph = next((x for x in SPARE if x not in used), ph)
+        if ph in used and ALT.get(ph) and ALT[ph] not in used:
+            ph = ALT[ph]
         used.append(ph); k["_photo"] = ph
     if kids:
         cards = '<div class="grid g3" style="margin-bottom:2.5rem">' + "".join(
