@@ -150,7 +150,7 @@
     var b = e.target.closest("button"); if (!b) return;
     $$("button", filt).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
     var f = b.getAttribute("data-filter");
-    $$(".tcard").forEach(function (c) { c.hidden = f !== "all" && c.getAttribute("data-service") !== f; });
+    $$(".tcard, .g-item").forEach(function (c) { c.hidden = f !== "all" && c.getAttribute("data-service") !== f; });
   });
 
   // ---------------------------------------------------------------- accessibility panel
