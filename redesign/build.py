@@ -106,7 +106,7 @@ PHOTO = {
     "NonFerrous": "cathodes", "AluminiumIngots": "ai-alingots", "CopperCathodes": "cathodes", "LeadIngots": "ai-leadingots",
     "NickelCathodes": "ai-nickel", "SSCoils": "coils2", "SSSheets": "sheets", "SSPipes": "sspipes",
     "Secondary": "sheets", "SecondaryFerrous": "sheets", "HRPO": "coils", "GICoils": "coils2", "CoverSheets": "sheets",
-    "EGCutSheets": "sheets", "SiliconCoils": "coils", "TinplateSheets": "sheets",  # TODO ai tinplate
+    "EGCutSheets": "sheets", "SiliconCoils": "coils", "TinplateSheets": "ai-tinplate",
     "EGSheets": "sheets", "SecondaryNonFerrous": "ai-alingots", "SecondaryAluminiumIngots": "ai-alingots",
     "SecondaryLeadIngots": "ai-leadingots", "SecondarySSCoils": "coils2",
     "Scrap": "scrap", "ScrapFerrous": "scrap", "RerollableScrap": "sections", "EndPlates": "hrsheet",
@@ -115,14 +115,14 @@ PHOTO = {
     "MSTurnings": "turnings", "TyreWireBundles": "tyres",  # TODO ai tyre wire
     "TinplateBundles": "scrap", "ScrapNonFerrous": "mixscrap", "SSScrap": "mixscrap", "SSSolid": "mixscrap",
     "SS430410": "mixscrap", "SS201": "mixscrap", "SS304316": "mixscrap",  # TODO ai stainless scrap
-    "SSTurnings": "turnings", "CleanAluminiumExtrusion": "alu",  # TODO ai extrusion
+    "SSTurnings": "turnings", "CleanAluminiumExtrusion": "ai-extrusion",
     "AluminiumWheels": "wheel", "MixSSScrap": "mixscrap", "BrassCopperMix": "brass", "UBCScrap": "ai-ubc",
     "LeadScrap": "scrap", "CopperWireScrap": "cuwire", "MixCopperScrap": "cuwire",  # TODO ai copper scrap
     "Foundry": "foundry", "CRCornerCutting": "scrap", "CRBundle": "scrap", "CRPunching": "scrap",
     "CastIronBorings": "turnings", "FoundryPigIron": "ai-pigiron",
-    "Skull": "pour", "ProcessedSkull": "pour", "PigIron": "ai-pigiron", "SecondaryPigIron": "ai-pigiron",
+    "Skull": "ai-skull", "ProcessedSkull": "ai-skull", "PigIron": "ai-pigiron", "SecondaryPigIron": "ai-pigiron",
     "Plastics": "ai-granules", "Granules": "ai-granules", "HDPE": "ai-granules", "LDPE": "ai-granules", "PP": "ai-granules",
-    "Minerals": "mine", "IronOre": "mine", "IronOreLumps": "haul", "IronOreFines": "quarry",
+    "Minerals": "mine", "IronOre": "mine", "IronOreLumps": "ai-orelumps", "IronOreFines": "ai-orefines",
     "MillScale": "ai-millscale", "MillScaleProduct": "ai-millscale",
     "Others": "port", "Coal": "coal", "Rice": "rice", "SoftCommodities": "rice", "UsedTyres": "tyres",
     "Aluminium": "ai-alingots", "AluminiumAlloys": "ai-alloyingots", "AluminiumWireRod": "ai-alwirerod",
