@@ -1,6 +1,7 @@
 :root{--ink:#0f1630;--ink-2:#161f40;--ink-3:#202b54;--paper:#f4f6fa;--paper-2:#e7ebf3;--line:#d6dce8;
 --accent:#3b4fd8;--accent-ink:#2c3db8;--accent-soft:#e3e7fb;--accent-light:#7cf0c4;--glow:rgba(124,240,196,.25)}
-.site-header .brand img.logo.wide{height:2.7rem;width:auto}
+.site-header .brand img.logo.wide{height:3.5rem;width:auto}
+@media (max-width:1080px){.site-header .brand img.logo.wide{height:clamp(2.5rem, 6vw, 3rem)}}
 .site-footer .brand img.logo.wide{background:#fff;padding:.5rem .8rem;border-radius:12px;height:3.6rem;width:auto}
 .prod{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:3rem;align-items:start}
 .tree{position:sticky;top:6rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;font-size:.92rem}
