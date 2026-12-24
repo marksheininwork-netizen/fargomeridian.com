@@ -31,3 +31,16 @@
 .gal-grid figcaption{padding:.7rem .9rem;font-size:.88rem}.gal-grid figcaption span{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.1em}
 .gal-search{width:100%;max-width:28rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;font:inherit;margin-bottom:1rem;background:var(--card)}
 @media(max-width:860px){.prod,.letter{grid-template-columns:minmax(0,1fr)}.prod>*{min-width:0}.prod .prose table{display:block;overflow-x:auto;max-width:100%}.tree{position:static}.person-card{grid-template-columns:1fr}.person-card img{max-width:14rem}}
+/* Compact, uncropped footer identity at narrow and wide widths. */
+.site-footer .foot-top > div { min-width: 0; }
+.site-footer .brand { min-width: 0; max-width: 100%; flex-wrap: wrap; }
+.site-footer .brand > span { min-width: 0; overflow-wrap: anywhere; }
+.site-footer .brand img.logo,
+.site-footer .brand img.logo.wide,
+.site-footer .brand img.brand-mark {
+  display: block; width: auto; height: auto; max-width: min(100%, 9rem);
+  max-height: 2.5rem; object-fit: contain; object-position: center;
+  flex: 0 1 auto; box-sizing: border-box;
+}
+.site-footer .brand img.logo.wide { padding: .25rem .4rem; }
+.site-footer .brand img.brand-mark { max-height: 2rem; max-width: 2rem; }
